@@ -1,6 +1,6 @@
 # Composer Portfolio: elderthesmall
 
-Hello! I am **elderthesmall**, a music composer with 4 years of experience.
+Hello! I am **elderthesmall**, a music composer with 4 years of experience. I mainly use FL Studio 2026 to do most of my works.
 
 ## Game Audio & Composition Works
 
